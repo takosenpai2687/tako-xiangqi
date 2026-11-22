@@ -1,4 +1,6 @@
-# tako-xiangqi
+<p align="center"><img src="docs/logo.svg" width="160" alt="Tako Xiangqi" /></p>
+
+<h1 align="center">tako-xiangqi</h1>
 
 ## 🍵 [Play now · 立即游玩](https://tako-xiangqi.netlify.app)
 

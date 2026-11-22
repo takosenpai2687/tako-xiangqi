@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title">
+  <title id="title">Tako Xiangqi: a red general piece being lifted and placed on the palace</title>
+  <style>
+    .piece, .shadow, .select, .ripple { transform-origin: 256px 256px; }
+    .piece { animation: move 4.8s cubic-bezier(.4, 0, .2, 1) infinite; }
+    .shadow { animation: shade 4.8s cubic-bezier(.4, 0, .2, 1) infinite; }
+    .select { animation: select 4.8s ease-in-out infinite; }
+    .target { animation: target 4.8s ease-in-out infinite; transform-origin: 0 0; }
+    .ripple { animation: ripple 4.8s ease-out infinite; }
+    @keyframes move {
+      0%, 10% { transform: translateY(0) scale(1); }
+      24% { transform: translateY(-30px) scale(1.06); }
+      42% { transform: translateY(-23px) scale(1.06); }
+      60% { transform: translateY(-30px) scale(1.06); }
+      67% { transform: translateY(0) scale(1); }
+      70% { transform: translateY(3px) scale(1.03, 0.97); }
+      75%, 100% { transform: translateY(0) scale(1); }
+    }
+    @keyframes shade {
+      0%, 10% { transform: translateY(0) scale(1); opacity: .55; }
+      24%, 60% { transform: translateY(26px) scale(1.12); opacity: .3; }
+      67%, 100% { transform: translateY(0) scale(1); opacity: .55; }
+    }
+    @keyframes select {
+      0%, 10% { opacity: 0; transform: scale(.94); }
+      24% { opacity: 1; transform: scale(1); }
+      42% { opacity: .55; transform: scale(1.03); }
+      60% { opacity: 1; transform: scale(1); }
+      67%, 100% { opacity: 0; transform: scale(.94); }
+    }
+    @keyframes target {
+      0%, 12% { opacity: 0; transform: scale(.5); }
+      26% { opacity: .95; transform: scale(1); }
+      42% { opacity: .6; transform: scale(.88); }
+      60% { opacity: .95; transform: scale(1); }
+      68%, 100% { opacity: 0; transform: scale(.5); }
+    }
+    @keyframes ripple {
+      0%, 67% { opacity: 0; transform: scale(1); }
+      69% { opacity: .75; transform: scale(1.02); }
+      92%, 100% { opacity: 0; transform: scale(1.5); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .piece, .shadow, .ripple { animation: none; }
+      .select, .target { animation: none; opacity: 0; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="tile">
+      <rect width="512" height="512" rx="116" />
+    </clipPath>
+    <radialGradient id="board" cx="50%" cy="46%" r="70%">
+      <stop offset="0" stop-color="#5a3320" />
+      <stop offset="1" stop-color="#22110a" />
+    </radialGradient>
+    <linearGradient id="lacquer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2443a" />
+      <stop offset="1" stop-color="#a31a14" />
+    </linearGradient>
+    <radialGradient id="wood" cx="42%" cy="34%" r="75%">
+      <stop offset="0" stop-color="#f6bd84" />
+      <stop offset="1" stop-color="#c8743a" />
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+    <g id="dot">
+      <circle r="21" fill="none" stroke="#f6ecdc" stroke-width="8" />
+      <circle r="7" fill="#f6ecdc" />
+    </g>
+  </defs>
+
+  <g clip-path="url(#tile)">
+    <rect width="512" height="512" fill="url(#board)" />
+
+    <!-- palace lines, engraved into the board -->
+    <g fill="none" stroke-linecap="round">
+      <g stroke="#7a4a30" stroke-width="5" opacity=".5" transform="translate(0 3)">
+        <path d="M96 -20 V532 M256 -20 V532 M416 -20 V532 M-20 96 H532 M-20 256 H532 M-20 416 H532 M96 96 L416 416 M416 96 L96 416" />
+      </g>
+      <g stroke="#160a05" stroke-width="5" opacity=".8">
+        <path d="M96 -20 V532 M256 -20 V532 M416 -20 V532 M-20 96 H532 M-20 256 H532 M-20 416 H532 M96 96 L416 416 M416 96 L96 416" />
+      </g>
+    </g>
+
+    <!-- legal-move markers on the palace corners -->
+    <g transform="translate(96 96)"><use class="target" href="#dot" /></g>
+    <g transform="translate(416 96)"><use class="target" href="#dot" /></g>
+    <g transform="translate(96 416)"><use class="target" href="#dot" /></g>
+    <g transform="translate(416 416)"><use class="target" href="#dot" /></g>
+
+    <circle class="ripple" cx="256" cy="262" r="140" fill="none" stroke="#f3c45a" stroke-width="6" />
+    <ellipse class="shadow" cx="256" cy="278" rx="138" ry="132" fill="#000" filter="url(#soft)" />
+
+    <g class="piece">
+      <circle class="select" cx="256" cy="256" r="152" fill="none" stroke="#f3c45a" stroke-width="9" />
+      <circle cx="256" cy="270" r="132" fill="#6f120d" />
+      <circle cx="256" cy="256" r="132" fill="url(#lacquer)" />
+      <circle cx="256" cy="256" r="113" fill="url(#wood)" />
+      <circle cx="256" cy="256" r="97" fill="none" stroke="#b3221a" stroke-width="5" />
+      <g font-family="'Kaiti SC', STKaiti, KaiTi, 'AR PL UKai CN', 'Songti SC', 'Noto Serif CJK SC', 'Source Han Serif SC', SimSun, serif" font-size="140" font-weight="700" text-anchor="middle">
+        <text x="256" y="308" fill="#f9d2a6" opacity=".7">帥</text>
+        <text x="256" y="305" fill="#b3221a">帥</text>
+      </g>
+      <path d="M150 214 A116 116 0 0 1 300 148" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".28" />
+    </g>
+  </g>
+</svg>
