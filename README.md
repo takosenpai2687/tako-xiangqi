@@ -2,7 +2,9 @@
 
 <h1 align="center">tako-xiangqi</h1>
 
-## 🍵 [Play now · 立即游玩](https://tako-xiangqi.netlify.app)
+<p align="center"><a id="en"></a>English | <a href="#zh">简体中文</a></p>
+
+<h2 align="center">🍵 <a href="https://tako-xiangqi.netlify.app">Play now · 立即游玩</a></h2>
 
 ![Xiangqi gameplay](docs/screenshots/xiangqi-tea-room-20261118.webp)
 
@@ -41,7 +43,9 @@ Depth counts plies (one side's move), not full turns. These are search limits, n
 - AI-assisted scene, models and textures; EventLabs sound effects.
 - AI: [Pikafish](https://github.com/official-pikafish/Pikafish), running locally via WebAssembly (GPLv3; NNUE weights for non-commercial use only).
 
-## 中文
+---
+
+<p align="center"><a id="zh"></a><a href="#en">English</a> | 简体中文</p>
 
 和室茶室中的 3D 中国象棋。
 
