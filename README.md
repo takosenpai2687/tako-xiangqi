@@ -40,7 +40,7 @@ Depth counts plies (one side's move), not full turns. These are search limits, n
 
 - Tech stack: Three.js and TypeScript.
 - Graphics: PBR materials, a procedurally generated room reflection map, soft shadows, contact occlusion, SSAO, SMAA, bloom, depth of field, and volumetric lighting.
-- AI-assisted scene, models and textures; EventLabs sound effects.
+- AI-assisted scene, models and textures; ElevenLabs sound effects.
 - AI: [Pikafish](https://github.com/official-pikafish/Pikafish), running locally via WebAssembly (GPLv3; NNUE weights for non-commercial use only).
 
 ---
@@ -79,5 +79,5 @@ Depth counts plies (one side's move), not full turns. These are search limits, n
 
 - 技术栈：Three.js、TypeScript。
 - 图形学：PBR 材质、程序生成的室内反射、软阴影、接触阴影、SSAO、SMAA 抗锯齿、泛光、景深与体积光。
-- AI 辅助制作场景、模型和贴图；EventLabs 生成音效。
+- AI 辅助制作场景、模型和贴图；ElevenLabs 生成音效。
 - AI：[Pikafish](https://github.com/official-pikafish/Pikafish)，通过 WebAssembly 在浏览器本地运行（GPLv3；NNUE 权重仅限非商业用途）。
